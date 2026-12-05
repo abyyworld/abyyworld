@@ -1,10 +1,10 @@
 # Akbar Juraev
 
-**Robotics & Software Engineer · Human-AI Interaction Researcher @ Birmingham**
+**Robotics and haptics researcher: touch, in people and in robots**
 
-BSc AI & CS @ **UoB** · HCI research @ **VR Lab** · **BhamXR** · **IEEE VR**
+BSc AI & CS @ **University of Birmingham** · Research Assistant @ **Extreme Robotics Lab** and **VR Lab**
 
-Co-author on a paper under review at **IEEE VR 2027**; **first author** on one in preparation for **ACM UIST 2027**.
+I study how people feel weight and contact, how robots sense force, and what goes wrong when computers guess the physics: haptics, tactile and force sensing, and sim-to-real for contact-rich manipulation. **First author** on a paper in preparation for **ACM UIST 2027**.
 
 **[akbarjuraev.com](https://www.akbarjuraev.com)** · [CV](https://www.akbarjuraev.com/cv.pdf) · [ORCID](https://orcid.org/0009-0008-7883-6699)
 
@@ -21,10 +21,6 @@ Wizard-of-Oz user study on how people understand, attribute, and recover from AI
 *Close your fist over a function on the laptop, open it toward the tablet, and it is there.*
 A laptop, phone, and tablet operating as one connected workspace: native Unity coordination server plus zero-install WebGL clients over the local network. Gesture-driven cross-device copy-paste captured with Meta Project Aria 2 glasses, over a real-time WebSocket-to-UDP bridge. Infrastructure for two controlled user studies. In preparation, targeting **ACM UIST 2027**.
 [Repository](https://github.com/abyyworld/omni-connect)
-
-**AgenticXR: Safe Agentic Authoring Inside Immersive Environments**
-*Letting an AI edit the world you are standing in is only safe if it can be tested somewhere else first.*
-A person in VR creates interactive behaviour by speaking, while AI agents generate, critique, and validate that behaviour before it is allowed to change the live scene. Generated code runs against a hidden clone of its target before it can touch the live scene. Builds on DreamCodeVR, originally developed at UCL. I'm a co-author; my code contribution made the server install on Apple Silicon and documented the macOS host setup. Submitted to **IEEE VR 2027**, under review.
 
 **LLM-Designed Affective VR Environments**
 *Can an LLM design a room that reliably makes you feel calm, and does the shape of the room change the answer?*
@@ -55,8 +51,6 @@ Independent reimplementation of a directional gender-bias evaluation method from
 
 ### Engineering
 
-**[Cicatrixa](https://github.com/abyyworld/Cicatrixa)**: a self-healing deployment system. It detects a crash in an app and pins the cause to a line, refuses to patch until it has written a failing test that reproduces the bug in a throwaway container, and accepts the patch only once that test passes and the existing suite stays green. The fix ships behind a canary that promotes or rolls back on error rate.
-
 **[Role Radar](https://github.com/abyyworld/internship-tracker)**: job tracker with over 3,000 open roles re-checked daily against each employer's own board, so closed roles drop out on their own, classified by category, region, term, and work-authorisation status. One-click evidence-checked CV tailoring that runs entirely on localhost; the public repo never receives the profile or generated documents. [Dashboard](https://abyyworld.github.io/internship-tracker/)
 
 **Drone EduTrain** (Robotics & Software Engineer, Tashkent): built the drone inspection app the company demos to investors. Detection runs on the handheld itself with no network, as an Android build and an offline browser version, and tracking counts each person once rather than once per frame.
@@ -76,7 +70,7 @@ Independent reimplementation of a directional gender-bias evaluation method from
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-`software engineering` · `applied ML` · `robot learning` · `computer vision` · `HCI` · `VR / XR` · `deployment & MLOps`
+`haptics` · `robotic manipulation` · `force and tactile sensing` · `sim-to-real` · `robot learning` · `VR / XR`
 
 ---
 
