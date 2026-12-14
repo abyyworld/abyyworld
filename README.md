@@ -14,7 +14,7 @@ Research Assistant in the **Virtual Reality Lab** and the **Extreme Robotics Lab
 ### Also
 
 - **[Drone Inspection App](https://abyyworld.github.io/Drone-visualisation-training/)**: finds and counts people in live drone video with no internet. Runs in your browser. [Code](https://github.com/abyyworld/Drone-visualisation-training)
-- **[Learning to grasp without labels](https://github.com/abyyworld/Simulated-grasping)**: learned from 15,000 of its own attempts. A simple depth rule still beats it, and the repo shows why.
+- **[Learning to grasp without labels](https://github.com/abyyworld/Simulated-grasping)**: learned from more than 13,000 of its own attempts. A simple depth rule still beats it, and the repo shows why.
 - **[Robot arm fastening](https://github.com/abyyworld/sim2real-squad-policy)**: 5th of 20 teams at the Reality Check hackathon, London, with Komiljon Kosimov and Shohjahon Jonuzokov.
 - **[ROS 2 grasp latency](https://github.com/abyyworld/ros2-grasp-latency)**: one camera-to-arm pipeline in C++ and Python. The C++ one keeps every frame at 30 Hz.
 - **[Semantic mapping](https://github.com/abyyworld/semantic-mapping)**: why a more accurate camera labeller can build a worse 3D map.
