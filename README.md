@@ -14,12 +14,6 @@ Research Assistant in the **Virtual Reality Lab** and the **Extreme Robotics Lab
 | <img src="media/grasp.gif" width="420" alt="A simulated Franka Panda arm picks up objects from a table"> | **[Learning to grasp without labels](https://github.com/abyyworld/Simulated-grasping)** <br> Learned from more than 13,000 of its own attempts. A simple depth rule still beats it, and the repo shows why. |
 | <img src="media/language.gif" width="420" alt="A simulated Franka Panda arm puts a purple block in a bowl and stacks a yellow one on it"> | **[Plain words to robot actions](https://github.com/abyyworld/language-to-robot-actions)** <br> Tell the arm what to do. A language model writes the plan, and a checker throws out anything the arm can't do before it moves. |
 
-More robotics:
-
-- **[ROS 2 grasp latency](https://github.com/abyyworld/ros2-grasp-latency)**: one camera-to-arm pipeline in C++ and Python. The C++ one keeps every frame at 30 Hz.
-- **[Robot eval toolkit](https://github.com/abyyworld/robot-eval-toolkit)**: is the new robot policy better, or did it get lucky?
-- **[Semantic mapping](https://github.com/abyyworld/semantic-mapping)**: why a more accurate camera labeller can build a worse 3D map.
-
 ### Robots, VR and people
 
 | | |
@@ -29,9 +23,6 @@ More robotics:
 
 **[RoomCall](https://akbar-juraev.github.io/#projects)**: step inside a real room together on a video call. Scan it with a phone, send one link, and everyone can grab and throw what's in it. My next study runs on it: when a virtual object's weight or friction is wrong, do people notice, and does touch help?
 
-### Apps
-
-- **[Drone Inspection App](https://abyyworld.github.io/Drone-visualisation-training/)**: finds and counts people in live drone video with no internet. Runs in your browser. [Code](https://github.com/abyyworld/Drone-visualisation-training)
-- **[Arise](https://abyyworld.github.io/arise/)**: a private life coach that works offline. [Code](https://github.com/abyyworld/arise)
+Try it in your browser: **[Drone Inspection App](https://abyyworld.github.io/Drone-visualisation-training/)** · **[Arise](https://abyyworld.github.io/arise/)**. Their code, and more robotics, is pinned below.
 
 [Website](https://akbar-juraev.github.io) · [LinkedIn](https://www.linkedin.com/in/akbarjuraev/) · [ORCID](https://orcid.org/0009-0008-7883-6699) · annolieberto@gmail.com
