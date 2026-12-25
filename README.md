@@ -28,4 +28,4 @@ Research Assistant in the **Virtual Reality Lab** and the **Extreme Robotics Lab
 
 Try it in your browser: **[Drone Inspection App](https://abyyworld.github.io/Drone-visualisation-training/)** · **[Arise](https://abyyworld.github.io/arise/)**. Their code, and more robotics, is pinned below.
 
-[Website](https://akbar-juraev.github.io) · [LinkedIn](https://www.linkedin.com/in/akbarjuraev/) · [ORCID](https://orcid.org/0009-0008-7883-6699) · annolieberto@gmail.com
+[Website](https://akbar-juraev.github.io) · [LinkedIn](https://www.linkedin.com/in/akbarjuraev/) · [ORCID](https://orcid.org/0009-0008-7883-6699) · hello@akbarjuraev.com
