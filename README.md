@@ -8,7 +8,7 @@ Research Assistant in the **Virtual Reality Lab** and the **Extreme Robotics Lab
 
 <a href="https://github.com/abyyworld/sim2real-squad-policy"><img src="media/bolt_and_nut.webp" width="800" alt="A simulated UR12e arm puts a small bolt in its hole and a nut in its pocket"></a>
 
-**[5th of 20 teams at the Reality Check robotics hackathon, London](https://github.com/abyyworld/sim2real-squad-policy).** A simulated UR12e picks up bolts and nuts and seats them in a fixture, with a guard that keeps contact force low. Built with Komiljon Kosimov and Shohjahon Jonuzokov.
+**[Built at the Reality Check robotics hackathon, London](https://github.com/abyyworld/sim2real-squad-policy).** A simulated UR12e picks up bolts and nuts and seats them in a fixture, with a guard that keeps contact force low. Built with Komiljon Kosimov and Shohjahon Jonuzokov.
 
 ### Robots you can watch
 
